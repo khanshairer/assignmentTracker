@@ -1,6 +1,6 @@
 # 📝 Assignment Triage System
 
-The **Assignment Triage System** is a **Python application** built with **Pygame** that helps users **manage and prioritize assignments** efficiently.  
+The **Assignment Triage System** is a **Python application** built with **tkinter** that helps users **manage and prioritize assignments** efficiently.  
 It uses a **Priority Queue data structure** to determine which task should be completed first based on urgency and importance, creating a guided workflow for academic or project-based tasks.
 
 ---
@@ -51,7 +51,7 @@ Here’s how the system looks in action:
 
 ## ⚙️ Tech Stack
 - **Language:** Python (3.8 or higher)  
-- **Graphics & UI:** Pygame  
+- **Graphics & UI:** tkinter  
 - **Core Data Structure:** Priority Queue (Min-Heap)  
 - **Storage:** Local file-based save/load system (JSON or text files)
 ---
@@ -79,11 +79,11 @@ Here’s how the system looks in action:
 
 ### **Prerequisites**
 - Python 3.8 or later  
-- Pygame installed
+- tkinter installed
 
-Install Pygame:
+Install tkinter:
 ```bash
-pip install pygame
+pip install tkinter
 
 
 ## 📂 Project Structure
